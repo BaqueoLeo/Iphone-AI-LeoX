@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "LeoX AI",
+    "slug": "leox-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "scheme": "leoxai",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.leox.ai",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "LeoX AI needs microphone access to record audio messages.",
+        "NSCameraUsageDescription": "LeoX AI needs camera access to take photos and videos.",
+        "NSPhotoLibraryUsageDescription": "LeoX AI needs photo library access to send images and videos.",
+        "NSPhotoLibraryAddUsageDescription": "LeoX AI needs to save photos to your library."
+      }
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "LeoX AI needs camera access to take photos and videos."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "LeoX AI needs photo library access to send images and videos."
+        }
+      ],
+      [
+        "expo-av",
+        {
+          "microphonePermission": "LeoX AI needs microphone access to record audio messages."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
